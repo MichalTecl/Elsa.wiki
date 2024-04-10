@@ -8,4 +8,4 @@ Jednotlivé typy problémů jsou přiřazeny různým uživatelům. Je také mo�
 ![image](https://github.com/MichalTecl/Elsa/assets/10805704/33bcedfa-e5ff-4490-9217-a58691eab198)
 
 ## Typy kontrol
-* **Opuštěné XY** každý materiál může mít nastavena kritéria, podle kterých se detekují tzv. opuštěné šarže. 
+* **Opuštěné XY** každý materiál může mít [nastavena kritéria](https://github.com/MichalTecl/Elsa/wiki/Materi%C3%A1l#nastaven%C3%AD-materi%C3%A1l%C5%AF-editor), podle kterých se detekují tzv. opuštěné šarže. 
