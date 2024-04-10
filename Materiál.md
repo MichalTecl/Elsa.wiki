@@ -8,4 +8,16 @@ Materiál je typ čehokoliv, co lze mít fyzicky ve skladu. Může to být surov
 
 ## Nastavení materiálů, editor
 Vytváření a úpravy materiálů se provádí pomocí UI Sklady - Konfigurace - záložka dle typu skladu:
- 
+![image](https://github.com/MichalTecl/Elsa/assets/10805704/4316c016-7056-4b20-a660-4e280f17ba3d)
+Každému materiálu lze nastavovat vlastnosti:
+
+* **Název** unikátní název používaný v celém systému
+* **Manipulační množství** typické množství a jednotka pro manipulaci s materiálem (g/kg má vliv na zobrazení v UI, důležité ale hlavně je, zda se používá hmotnost či ks...)
+* **Automaticky spravovat šarže** pokud je aktivní, systém sám přiděluje čísla šarží a sám vybírá, z jaké šarže se odebere při spotřebě. Prakticky pro materiály, kde se šarže nesledují, např. obaly
+* **Sledovat čísla faktur** - při zakládání šarže je povinné vyplnění č. faktury, na kterou byl materiál nakoupen
+* **Sledovat nákupní cenu** - při zakládání šarže je povinné vyplnění ceny, za kterou byl materiál nakoupen
+* **Sledovat výrobní cenu** - při zakládání šarže je povinné vyplnění výrobní ceny
+* **Sledovat dodavatele** - při zakládání šarže je povinné vyplnění dodavatele, od kterého byl materiál nakoupen
+* **Může být vyřízen v digitální podobě** - pro dárkové poukazy a pod., které fyzicky nemusí existovat
+* **Varovat při minimálním množství** - systém varuje, pokud zásoba materiálu na skladě podkročí zadané množství (funkce Stav skladu TODO link)
+* **Detekovat opuštěné šarže** - aby 
