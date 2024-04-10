@@ -9,6 +9,7 @@ Materiál je typ čehokoliv, co lze mít fyzicky ve skladu. Může to být surov
 ## Nastavení materiálů, editor
 Vytváření a úpravy materiálů se provádí pomocí UI Sklady - Konfigurace - záložka dle typu skladu:
 ![image](https://github.com/MichalTecl/Elsa/assets/10805704/4316c016-7056-4b20-a660-4e280f17ba3d)
+
 Každému materiálu lze nastavovat vlastnosti:
 
 * **Název** unikátní název používaný v celém systému
@@ -20,4 +21,4 @@ Každému materiálu lze nastavovat vlastnosti:
 * **Sledovat dodavatele** - při zakládání šarže je povinné vyplnění dodavatele, od kterého byl materiál nakoupen
 * **Může být vyřízen v digitální podobě** - pro dárkové poukazy a pod., které fyzicky nemusí existovat
 * **Varovat při minimálním množství** - systém varuje, pokud zásoba materiálu na skladě podkročí zadané množství (funkce Stav skladu TODO link)
-* **Detekovat opuštěné šarže** - aby 
+* **Detekovat opuštěné šarže** - pokud je vyžadováno hlídání "opuštěných" šarží, lze nastavit každému materiálu podmínky této kontroly. Nastaví se počet dnů, po kterých je šarže považována za opuštěnou. Tento počet dnů může být od vytvoření šarže, nebo od posledního použití (použitím se myslí spotřeba při výrobě, prodej v e-shopu, alokace nebo navrácení do/z prodejní akce). Po uplynutí nastaveného počtu dnů od požadované události může být zbývající množství šarže automaticky přesunuto do odpadu, nebo může být 
