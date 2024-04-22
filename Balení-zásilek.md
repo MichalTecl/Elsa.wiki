@@ -19,6 +19,12 @@ Pokud jsou všem položkám objednávky nastaveny šarže (a objednávka byla fy
 
 ![image](https://github.com/MichalTecl/Elsa/assets/10805704/5aa3e1d6-dd00-4bc4-835b-615a68fc073e)
 
+## Režim "Checklist"
+Pro lepší přehlednost při balení větších objednávek je možné aktivovat tzv. režim checklist:
+![image](https://github.com/MichalTecl/Elsa/assets/10805704/5089d99f-230e-4de1-aeb8-5397337aae72)
+Pokud je tento režim ktivní, je u každé položky objednávky zobrazeno zaškrtávací políčko, jehož zaškrtnutím si obsluha může označit položky jako vložené do aktuálně zpracovávané zásilky. Režim checklist lze zapnout a vypnout výše zobrazenou ikonou. Automaticky se aktivuje pro objednávky s deseti a více položkami. Stav zaškrtnutí se ukládá do paměti prohlížeče po dobu 3 dnů. 
+
+
 
 
 
