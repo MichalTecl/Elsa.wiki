@@ -15,4 +15,11 @@ V případě položky objednávky o více kusech je možné položku složit z v
 
 ![image](https://github.com/MichalTecl/Elsa/assets/10805704/28b89a7d-6aa8-483b-823c-9e3a67652644)
 
+Pokud jsou všem položkám objednávky nastaveny šarže (a objednávka byla fyzicky zabalena), je možné tlačítkem "Zabaleno" objednávku označit jako zabalenou. Objednávka bude označena jako zabalená v ERP systému (zdrojový ERP, ve kterém bude objednávka také vypořádána, je vždy vypsán v pravém horním rohu nad položkami objednávky):
+
+![image](https://github.com/MichalTecl/Elsa/assets/10805704/5aa3e1d6-dd00-4bc4-835b-615a68fc073e)
+
+
+
+
  
