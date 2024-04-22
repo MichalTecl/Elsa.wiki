@@ -3,5 +3,16 @@ Modul pro balení objednávek se otevře po zadání posledních alespoň třech
 
 ## Postup balení
 V počátečním stavu jsou všechny položky objednávky označeny symbolem červeného otazníku, který znamená neřiřazenou šarži:
+
 ![image](https://github.com/MichalTecl/Elsa/assets/10805704/285f9c7d-2ca8-43a0-9c90-0b622d221444)
 
+Pro to, aby mohla být zásilka v systému označena jako odeslaná, je třeba vyplnuit u všech položek číslo šarže (příp. čísla šarží), které se do dané objednávky skutečně zabalí. Pro zadání šarže je třeba kliknout na ikonu otazníku a vyplnit tři poslední čísla šarže, která je balena:
+
+![image](https://github.com/MichalTecl/Elsa/assets/10805704/e2888904-786f-403e-a04e-49cfad9bacf6)
+ Po potvrzení zadání klávesou Enter proběhne validace (existence šarže a dostupnost potřebného množství), pokud je vše v pořádku, nastaví se zadaná šarže pro daný produkt jako default. To znamená, že stejné číslo šarže bude u stejného produktu vždy předvyplněno, dokud dostupné množství neklesne na 0, nebo uživatel číslo šarže ručně nezmění.
+
+V případě položky objednávky o více kusech je možné položku složit z více šarží:
+
+![image](https://github.com/MichalTecl/Elsa/assets/10805704/28b89a7d-6aa8-483b-823c-9e3a67652644)
+
+ 
