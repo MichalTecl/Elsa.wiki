@@ -13,5 +13,15 @@ Přenášejí se pouze následující pole:
 
 ## Aktivní prodejce
 Za "aktivního prodejce" Elsa považuje takového VO, který učinil alespoň dvě objednávky, z nichž alespoň jedna byla v posledních pěti měsících. U aktivních prodejců je očekáváno nastavení polí "E-Shop" a/nebo "Kamenný obchod" v RayNetu:
+
 ![image](https://github.com/MichalTecl/Elsa/assets/10805704/1f499e23-aa10-4107-85a6-c011b0dc7543)
+
+Pokud aktivní prodejce toto nastavení nemá, upozorňuje Inspektor.
+
+## Generování mapy prodejen
+Aktivní prodejce, který má zaškrtnutu možnost "Kamenná prodejna", musí mít v RayNetu jednu nebo více adres prodejny. Název adresy prodejny vždy musí začínat výrazem "Prodejna". Za mezerou je pak zobrazovaný název prodejny:
+
+![image](https://github.com/MichalTecl/Elsa/assets/10805704/6ec61f8f-a83f-4e61-930a-41235b3d4686)
+
+Adresa musí mít vyplněnu ulici, město, GPS souřadnice + alespoň jedna adresa VO musí mít vyplněno WWW.
 
