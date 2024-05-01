@@ -19,9 +19,11 @@ Za "aktivního prodejce" Elsa považuje takového VO, který učinil alespoň dv
 Pokud aktivní prodejce toto nastavení nemá, upozorňuje Inspektor.
 
 ## Generování mapy prodejen
-Aktivní prodejce, který má zaškrtnutu možnost "Kamenná prodejna", musí mít v RayNetu jednu nebo více adres prodejny. Název adresy prodejny vždy musí začínat výrazem "Prodejna". Za mezerou je pak zobrazovaný název prodejny:
+Aktivní prodejce, který má zaškrtnutu možnost "Kamenná prodejna", musí mít v RayNetu jednu nebo více adres prodejny. Název adresy prodejny vždy musí začínat výrazem "Prodejna". Za mezerou je pak název prodejny tak, jak bude zobrazen na mapě:
 
-![image](https://github.com/MichalTecl/Elsa/assets/10805704/6ec61f8f-a83f-4e61-930a-41235b3d4686)
+![image](https://github.com/MichalTecl/Elsa/assets/10805704/a49186ad-8cbd-49a4-b892-57b74de8d575)
 
 Adresa musí mít vyplněnu ulici, město, GPS souřadnice + alespoň jedna adresa VO musí mít vyplněno WWW.
+
+Pravidelný noční job sestavuje mapu prodejen
 
