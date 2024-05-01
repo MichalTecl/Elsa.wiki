@@ -10,9 +10,13 @@ Jednotlivé typy problémů jsou přiřazeny různým uživatelům. Je také mo�
 ## Typy kontrol
 * **Opuštěné XY** každý materiál může mít [nastavena kritéria](https://github.com/MichalTecl/Elsa/wiki/Materi%C3%A1l#nastaven%C3%AD-materi%C3%A1l%C5%AF-editor), podle kterých se detekují tzv. opuštěné šarže. 
 * **Chybějící hmotnost produktu** byl objednán produkt, který nemá ve Floxu nastavenu hmotnost
-* **Neznámý produkt v e-shopu** byl objednán produkt, pro který neexistuje v Else mapování na materiál (úpravy pomocí XLS "Mapování produktů e-shopu")
-* **Materiály bez skupiny** nalezen materiál, který není přiřazen do žádné skupiny pro reporting (úpravy pomocí XLS "Skupiny produktů")
-* **Nevyřízené objednávky** upozorňuje na objednávky, které jsou v některém z nastavených stavů déle než maximální počet dnů (obr)
+![image](https://github.com/MichalTecl/Elsa/assets/10805704/1dcbb9b8-e2d8-4362-b556-cedaf10223bf)
+
+* **Neznámý produkt v e-shopu** byl objednán produkt, pro který neexistuje v Else mapování na materiál (úpravy pomocí [XLS](https://github.com/MichalTecl/Elsa/wiki/Xls-Import-Export) "Mapování produktů e-shopu")
+* **Materiály bez skupiny** nalezen materiál, který není přiřazen do žádné skupiny pro reporting (úpravy pomocí [XLS](https://github.com/MichalTecl/Elsa/wiki/Xls-Import-Export) "Skupiny produktů")
+* **Nevyřízené objednávky** upozorňuje na objednávky, které jsou v některém z nastavených stavů déle než maximální počet dnů 
+![image](https://github.com/MichalTecl/Elsa/assets/10805704/6ea791ae-e394-4aed-a13b-c79563fff6fb)
+
 * **Duplicitní variabilní symbol** byla importována objednávka, jejíž VS již byl použit 
 * **Nesouhlasící Číslo objednávky / VS / Č. předfaktury** byla importována objednávka, která nemá stejné hodnoty Číslo objednávky / VS / Č. předfaktury
 * **Objednávky bez přiřazených šarží** objednávka byla vyřízena, ale nebyly přiřazeny šarže všem položkám (vyřízena mimo Elsu)
