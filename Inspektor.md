@@ -15,15 +15,18 @@ Jednotlivé typy problémů jsou přiřazeny různým uživatelům. Je také mo�
 * **Neznámý produkt v e-shopu** byl objednán produkt, pro který neexistuje v Else mapování na materiál (úpravy pomocí [XLS](https://github.com/MichalTecl/Elsa/wiki/Xls-Import-Export) "Mapování produktů e-shopu")
 * **Materiály bez skupiny** nalezen materiál, který není přiřazen do žádné skupiny pro reporting (úpravy pomocí [XLS](https://github.com/MichalTecl/Elsa/wiki/Xls-Import-Export) "Skupiny produktů")
 * **Nevyřízené objednávky** upozorňuje na objednávky, které jsou v některém z nastavených stavů déle než maximální počet dnů 
+
 ![image](https://github.com/MichalTecl/Elsa/assets/10805704/6ea791ae-e394-4aed-a13b-c79563fff6fb)
 
 * **Duplicitní variabilní symbol** byla importována objednávka, jejíž VS již byl použit 
 * **Nesouhlasící Číslo objednávky / VS / Č. předfaktury** byla importována objednávka, která nemá stejné hodnoty Číslo objednávky / VS / Č. předfaktury
 * **Objednávky bez přiřazených šarží** objednávka byla vyřízena, ale nebyly přiřazeny šarže všem položkám (vyřízena mimo Elsu)
 * **Změna platební metody** objednávka má být zaplacena kartou, ale byla nalezena platba na účet se shodným variabilním symbolem
-* **Chybějící typ obchodu** aktivní prodejce nemá v CRM systému zvolený typ obchodu (link)
-* **Chybějící adresa prodejny** aktivní prodejce má kamennou prodejnu, ale nemá v CRM systému žádnou adresu prodejny (link)
-* **Nekompletní adresa prodejny** chybí některé povinné pole adresy prodejny (link)
-* **Aktivní prodejce dlouho neobjednal** zbývá méně než jeden měsíc do vyřazení VO z aktivních prodejců (link)
+* **Chybějící typ obchodu** aktivní prodejce nemá v CRM systému zvolený typ obchodu ([více](https://github.com/MichalTecl/Elsa/wiki/Zpracov%C3%A1n%C3%AD-velkoobchodn%C3%ADch-u%C5%BEivatel%C5%AF#aktivn%C3%AD-prodejce))
+* **Chybějící adresa prodejny** aktivní prodejce má kamennou prodejnu, ale nemá v CRM systému žádnou adresu prodejny ([více](https://github.com/MichalTecl/Elsa/wiki/Zpracov%C3%A1n%C3%AD-velkoobchodn%C3%ADch-u%C5%BEivatel%C5%AF#aktivn%C3%AD-prodejce))
+* **Nekompletní adresa prodejny** chybí některé povinné pole adresy prodejny ([více](https://github.com/MichalTecl/Elsa/wiki/Zpracov%C3%A1n%C3%AD-velkoobchodn%C3%ADch-u%C5%BEivatel%C5%AF#aktivn%C3%AD-prodejce))
+* **Aktivní prodejce dlouho neobjednal** zbývá méně než jeden měsíc do vyřazení VO z [aktivních prodejců](https://github.com/MichalTecl/Elsa/wiki/Zpracov%C3%A1n%C3%AD-velkoobchodn%C3%ADch-u%C5%BEivatel%C5%AF#aktivn%C3%AD-prodejce)
 * **Nepřímé náklady** nebyla zadána hodnota nepřímých nákladů pro aktuální měsíc
 * **VO bez OZ** nalezen velkoodběratel, který nemá přiřazeného žádného obchodního zástupce (nutno upravit ve Floxu)
+
+![image](https://github.com/MichalTecl/Elsa/assets/10805704/acf352f8-2b91-45d0-bb70-f859e982b28a)
