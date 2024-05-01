@@ -9,5 +9,9 @@ Přenášejí se pouze následující pole:
   * Spravují se pouze dva typy adres: "Sídlo klienta", "Poslední doručovací adresa". Adresy s jiným názvem zůstávají v RN nedotčené
   * Sídlo klienta se bere z registrace klienta ve Floxu (dialog klienta, záložka "Adresa")
   * Poslední doručovací adresa je dor. adresa z nejnovější objednávky klienta
-  * Přenáší se tato pole: Ulice, město, PSČ, telefon, email (v případě doručovací adresy je to e-mail kontaktní osoby, v případě primárná adresy je to e-mail z formuláře "Firma")
+  * Přenáší se tato pole: Ulice, město, PSČ, telefon, email (v případě doručovací adresy je to e-mail kontaktní osoby, v případě primární adresy je to e-mail z formuláře "Firma")
+
+## Aktivní prodejce
+Za "aktivního prodejce" Elsa považuje takového VO, který učinil alespoň dvě objednávky, z nichž alespoň jedna byla v posledních pěti měsících. U aktivních prodejců je očekáváno nastavení polí "E-Shop" a/nebo "Kamenný obchod" v RayNetu:
+![image](https://github.com/MichalTecl/Elsa/assets/10805704/1f499e23-aa10-4107-85a6-c011b0dc7543)
 
