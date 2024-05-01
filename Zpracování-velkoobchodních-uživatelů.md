@@ -25,5 +25,5 @@ Aktivní prodejce, který má zaškrtnutu možnost "Kamenná prodejna", musí m�
 
 Adresa musí mít vyplněnu ulici, město, GPS souřadnice + alespoň jedna adresa VO musí mít vyplněno WWW.
 
-Pravidelný noční job sestavuje mapu prodejen
+Pravidelný noční job sestavuje mapu prodejen -> následující den by se měly provedené změny projevit na [mapě](https://www.biorythme.cz/prodejny)
 
