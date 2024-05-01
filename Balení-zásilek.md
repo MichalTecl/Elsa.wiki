@@ -9,7 +9,8 @@ V počátečním stavu jsou všechny položky objednávky označeny symbolem če
 Pro to, aby mohla být zásilka v systému označena jako odeslaná, je třeba vyplnuit u všech položek číslo šarže (příp. čísla šarží), které se do dané objednávky skutečně zabalí. Pro zadání šarže je třeba kliknout na ikonu otazníku a vyplnit tři poslední čísla šarže, která je balena:
 
 ![image](https://github.com/MichalTecl/Elsa/assets/10805704/e2888904-786f-403e-a04e-49cfad9bacf6)
- Po potvrzení zadání klávesou Enter proběhne validace (existence šarže a dostupnost potřebného množství), pokud je vše v pořádku, nastaví se zadaná šarže pro daný produkt jako default. To znamená, že stejné číslo šarže bude u stejného produktu vždy předvyplněno, dokud dostupné množství neklesne na 0, nebo uživatel číslo šarže ručně nezmění.
+ 
+Po potvrzení zadání klávesou Enter proběhne validace (existence šarže a dostupnost potřebného množství), pokud je vše v pořádku, nastaví se zadaná šarže pro daný produkt jako default. To znamená, že stejné číslo šarže bude u stejného produktu vždy předvyplněno, dokud dostupné množství neklesne na 0, nebo uživatel číslo šarže ručně nezmění.
 
 V případě položky objednávky o více kusech je možné položku složit z více šarží:
 
