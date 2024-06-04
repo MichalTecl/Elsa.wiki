@@ -1,6 +1,6 @@
 # Přidávání náhledu produktů do blogu
 
-1. v textovém editoru (Word...) si připravit značku, která začíná \<p class="productStripSource" style="display: none;"\> a končí \</p\>, obsahem jsou 3 url na stránky produktu na e-shopu oddělené odřádkováním nebo např. mezerou. Příklad:
+**1. v textovém editoru (Word...) si připravit značku**, která začíná \<p class="productStripSource" style="display: none;"\> a končí \</p\>, obsahem jsou 3 url na stránky produktu na e-shopu oddělené odřádkováním nebo např. mezerou. Příklad:
 
 ```html
 <p class="productStripSource" style="display: none;">	
@@ -13,10 +13,68 @@
 > Adresy mohou být uvedeny bez serveru, tj. např.: /p/209/sleva-15-namixuj-si-svou-sadu-kosmetiky ale i celé https://snap0330-ana.flox.cz/p/184/balzam-na-rty-s-chia-olejem-meloun
 > Nevýhoda používání celých adres je, že náhledy nebudou funkční po přenesení na stínovou kopii, případně pokud se někde něco zobrazuje ve formě "ana.flox.cz" místo "biorythme.cz"
 
-2. V editoru blogového příspěvku přepnout na HTML zobrazení a připravenou značku vložit na místo, kde má být náhled zobrazen:
-![image](https://github.com/MichalTecl/Elsa/assets/10805704/72070f1f-c313-4439-b236-7e30e9f24471)
+**2. V editoru blogového příspěvku připravit na požadovaném místě **odřádkování****:
+(Je důležité, aby námi vkládaná značka nebyl vnořena do jiných HTML značek používaných sytémem Flox)
 
-> [!WARNING]
-> Pozor
+![image](https://github.com/MichalTecl/Elsa/assets/10805704/dcd5b90b-241a-46bc-8daf-c1654eb228d4)
+
+
+Přepnout do HTML režimu:
+
+![image](https://github.com/MichalTecl/Elsa/assets/10805704/e5010312-b29b-4b0e-8c42-3b5008271146)
+
+a vyhledat na předpokládaném místě odřádkování (tj. prázný odstavec \<p\>\</p\>):
+
+![image](https://github.com/MichalTecl/Elsa/assets/10805704/43944b6a-3392-4a7e-b846-8da341343649)
+
+Prázdný odstavec v HTML nahradit připravenou značkou:
+
+![image](https://github.com/MichalTecl/Elsa/assets/10805704/82122b76-94c1-4030-8c81-08dcdde600fb)
+
+
+**3. Příspěvek uložit a zkontrolovat**, že se náhledy správně zobrazují v článku:
+
+![image](https://github.com/MichalTecl/Elsa/assets/10805704/66bc62d4-332e-4b71-9822-7bf68117f5ca)
+
+
+
+***
+Náhledy vygenerované z defaultního obsahu stránek s produkty často nevyhovují, např. kvůli dlouhému popisku atd. Pro potřeby náhledů je možné vytvořit **alternativní data produktu**:
+
+1. V textovém editoru (Word...) si připravíme značku, která začíná _\<p class="blogProductDataSet" style="display: none;"\>{_ a končí _}\</p\>_. Obsahem pak jsou dvojice typu "klíč":"hodnota"***,***
+
+```html
+<p class="blogProductDataSet" style="display: none;">
+{		
+    "productTitle":"Alternativní nadpis produktu",
+    "productDescription":"Alternativní popisek produktu",
+    "imageUrl":"alternativni/url/obrazku"
+}			
+</p>
+```
+Klíče jsou fixní productTitle, productDescription, imageUrl. Hodnotou může být cokoliv. Je nutné dodržet formát, tedy uzavření do složených závorek, uvozovky, dvojtečky, čárky... Pokud by v hodnotě musely bát uvozovky, je třeba před ně vložit zpětné lomítko. Př::
+
+```html
+<p class="blogProductDataSet" style="display: none;">
+{	
+    "productDescription":"popisek, kde je něco \"v uvozovkách\", které ale díky zpětnému lomítku nejsou považovány za speciální znak"
+}			
+</p>
+```
+
+2. Otevřeme Dlouhý popis produktu v HTML:
+
+![image](https://github.com/MichalTecl/Elsa/assets/10805704/9d4b0851-18b3-407a-9560-cd566465899a)
+ 
+a na úplný konec vložíme připravenou značku:
+
+![image](https://github.com/MichalTecl/Elsa/assets/10805704/1c2cbb7c-8cbb-4b64-a6fd-5058f912581b)
+
+3. Zkontrolujeme, že se v blogovém článku produkt zobrazuje s alternativními daty:
+
+
+
+
+
 
 
