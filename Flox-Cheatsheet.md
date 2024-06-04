@@ -1,26 +1,17 @@
 # Přidávání náhledu produktů do blogu
 
-1. Připravit stránku s požadovaným výběrem produktů (https://www.biorythme.cz/e-shop/kremy-vyber-do-blogu)
-![image](https://github.com/MichalTecl/Elsa/assets/10805704/54ef0076-77bb-48f9-80a6-ec49fd66b020)
-
-2. Tato stránka musí obsahovat HTML blok s tímto kódem:
-```html
-<script src="/files/mt/productpreviewstrip.js" data-privacy-group="regular"></script>
-```
-
-3. V blogovém příspěvku přepnout na zobrazení "HTML":
-![image](https://github.com/MichalTecl/Elsa/assets/10805704/7be69279-7ffc-49ec-b12f-df19647c9baa)
-
-V HTML na požadované místo vložit tento kód pro zobrazení výběru:
+1. v textovém editoru (Word...) si připravit značku, která začíná \<p class="productStripSource" style="display: none;"\> a končí \</p\>, obsahem jsou 3 url na stránky produktu na e-shopu oddělené odřádkováním nebo např. mezerou. Příklad:
 
 ```html
-<div class="productPreviewStripFrameContainer">
-  <iframe class="productPreviewStripFrame" src="ZDE VLOŽIT URL NA STRÁNKU S NÁHLEDEM" data-privacy-group="regular"></iframe>
-</div>
+<p class="productStripSource" style="display: none;">	
+  /p/209/sleva-15-namixuj-si-svou-sadu-kosmetiky
+  /p/186/balzam-n-arty-s-chia-olejem-malina
+  https://snap0330-ana.flox.cz/p/184/balzam-na-rty-s-chia-olejem-meloun
+</p>
 ```
+> [!TIP]
+> Adresy mohou být uvedeny bez serveru, tj. např.: /p/209/sleva-15-namixuj-si-svou-sadu-kosmetiky ale i celé https://snap0330-ana.flox.cz/p/184/balzam-na-rty-s-chia-olejem-meloun
+> Nevýhoda používání celých adres je, že náhledy nebudou funkční po přenesení na stínovou kopii, případně pokud se někde něco zobrazuje ve formě "ana.flox.cz" místo "biorythme.cz"
 
-
-Tedy např:
-![image](https://github.com/MichalTecl/Elsa/assets/10805704/3d53069d-5f3e-48cf-8717-5b880a25e25a)
 
 
