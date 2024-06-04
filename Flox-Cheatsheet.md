@@ -72,7 +72,9 @@ a na úplný konec vložíme připravenou značku:
 
 3. Zkontrolujeme, že se v blogovém článku produkt zobrazuje s alternativními daty:
 
+![image](https://github.com/MichalTecl/Elsa/assets/10805704/7ee69a6c-e735-49f1-9310-832583813743)
 
+[demo](https://snap0330-ana.flox.cz/n/jak-jsme-pridali-nahledy-produktu)
 
 
 
