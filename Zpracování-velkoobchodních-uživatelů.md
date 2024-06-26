@@ -27,3 +27,10 @@ Adresa musí mít vyplněnu ulici, město, GPS souřadnice + alespoň jedna adre
 
 Pravidelný noční job sestavuje mapu prodejen -> následující den by se měly provedené změny projevit na [mapě](https://www.biorythme.cz/prodejny)
 
+Adres prodejen může být k jednomu prodejci zadáno i více než jedna, název každé z nich musí začínat řetězcem "Prodejna " a dále pokračovat jedinečným názvem (např. "Prodejna naBoso Dejvice", "Prodejna naBoso Brno", "Prodejna naBoso Zlín")
+
+Kvůli chybě v systému RayNet je třeba často GPs souřadnice zadávat ručně. Získat je lze např. z map Google - po nalezení prodejny kliknout pravým tlačítkem na marker:
+
+![image](https://github.com/MichalTecl/Elsa/assets/10805704/7eef1978-29ec-4b28-9f67-9e5fdac77a1d)
+ 
+
