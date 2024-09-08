@@ -16,7 +16,9 @@ Za "aktivního prodejce" Elsa považuje takového VO, který učinil alespoň dv
 
 ![image](https://github.com/MichalTecl/Elsa/assets/10805704/1f499e23-aa10-4107-85a6-c011b0dc7543)
 
-Pokud aktivní prodejce toto nastavení nemá, upozorňuje Inspektor.
+Pokud aktivní prodejce toto nastavení nemá, upozorňuje Inspektor. 
+
+Na aktivního prodejce, který neobjednal více nž 4 měsíce, upozorňuje kontrola inspektoru nazvaná "VO na odchodu".
 
 ## Generování mapy prodejen
 Aktivní prodejce, který má zaškrtnutu možnost "Kamenná prodejna", musí mít v RayNetu jednu nebo více adres prodejny. Název adresy prodejny vždy musí začínat výrazem "Prodejna". Za mezerou je pak název prodejny tak, jak bude zobrazen na mapě:
