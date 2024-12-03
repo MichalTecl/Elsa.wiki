@@ -77,6 +77,12 @@ a na úplný konec vložíme připravenou značku:
 [demo](https://snap0330-ana.flox.cz/n/jak-jsme-pridali-nahledy-produktu)
 
 
+# Customizace titulku výpisu produktů
+
+Administrace -> Stránky -> Rozkliknout stránku s produkty -> Kliknutím a název otevřít blok "Zobrazit vybrané produkty" nebo "Zobrazit vybrané kategorie" -> Přejít na záložku "Nastavení bloku" -> Požadovaný text vyplnit do kolonky "Nadpis":
+
+![image](https://github.com/user-attachments/assets/16d1494f-c15b-425c-b439-8aa38189277e)
+
 
 
 
