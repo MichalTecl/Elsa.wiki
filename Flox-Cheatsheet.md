@@ -76,6 +76,12 @@ a na úplný konec vložíme připravenou značku:
 
 [demo](https://snap0330-ana.flox.cz/n/jak-jsme-pridali-nahledy-produktu)
 
+# Vložení formuláře pro sběr e-mailů do těla textu blogu
+
+V HTML režimu editace článku na příslušné místo vložit značku:
+```html
+<p class="mailCollectForm" style="display:none; min-height:361px"></p>
+```
 
 # Customizace titulku výpisu produktů
 
