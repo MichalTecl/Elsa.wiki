@@ -1,5 +1,5 @@
 # Přehled zásob
-Na hlavní stránce v sekci "Sklady" je link po otevření modulu "Přehled zásob". Přímo na hlavní stránce je signalizován případný nedostatek některých materiálů ikonou vykřičníku. Najetím myší na tuto ikonu je možné zobrazit přehled materiálů s nedostatečným množstvím:
+Na hlavní stránce v sekci "Sklady" je link modulu "Přehled zásob". Přímo na hlavní stránce je signalizován případný nedostatek některých materiálů ikonou vykřičníku. Najetím myší na tuto ikonu je možné zobrazit přehled materiálů s nedostatečným množstvím:
 ![image](https://github.com/user-attachments/assets/b3a5ce66-0add-445d-9ae8-0604d3cc0fb6)
 
 Uvnitř modulu je report zobrazující aktuální stavy zásob všech materiálů. Každý uživatel si může přiřazovat (symbolem "+") nebo odřazovat (symbol přeškrtnutého zvonečku) sledování jednotlivých druhů materiálů. Na každé záložce se zobrazuje počet materiálů s nedostatečným množstvím:
@@ -11,3 +11,5 @@ V tabulce materiálů je možné kliknutím na název materiálu nebo číslo š
 V záložce "Suroviny" jsou navíc sloupce "Dodavatel" a "Objednáno". Na název dodavatele je možné kliknout, čímž se zobrazí kontaktní údaje daného dodavatele a vyfiltrují se zobrazené materiály na ty, které se odebírají od tohoto dodavatele. (Dodavatel se určuje podle dodavatele na poslední faktuře za každý materiál)
 ![image](https://github.com/user-attachments/assets/81dcf200-baf9-4b12-a99a-16a43356d5f7)
 
+Sloupec "Objednáno" slouží k poznamenání data odeslání objednávky daného materiálu. Tím se přesune materiál s nedostatečným množstvím do méně závažného stavu a report tedy přehledně zobrazuje položky, které vyžadují pozornost. Po najetí myší na prázdné políčko sloupce "Objednáno" se zobrazí ikonka pro zadání data, nebo tlačítko "Dnes", kterým se zadá dnešní datum. Hodnota ve sloupci "Objednáno" platí do naskladnění šarže novější než je datum objednání.
+![image](https://github.com/user-attachments/assets/44823fbc-20fe-4d00-b136-7b58558f5815)
