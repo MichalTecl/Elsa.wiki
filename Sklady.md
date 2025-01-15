@@ -23,9 +23,12 @@ Sloupec "Objednáno" slouží k poznamenání data odeslání objednávky danéh
 
 ![image](https://github.com/user-attachments/assets/44823fbc-20fe-4d00-b136-7b58558f5815)
 
-Pokud má příslušný dodavatel ([Systém -> Data -> Dodavatelé](https://robotelsa.com/UI/Pages/SysData/SysDataPage.html)) nastavenu hodnotu "Počet dnů na doručení objednávky", kontroluje se, zda od data objednání již neuběhla delší než tato nastavená doba. Po jejím uplynutí se záznam suroviny opět přesune do závažného stavu a datum objednání se zvýrazní:
+Pokud má příslušný dodavatel ([Systém -> Data -> Dodavatelé](https://robotelsa.com/UI/Pages/SysData/SysDataPage.html)) nastavenu hodnotu "Počet dnů na doručení objednávky", kontroluje se, zda od data objednání již neuběhla delší než tato nastavená doba. Po jejím uplynutí se záznam suroviny opět přesune do závažného stavu a ukáže se ikonka hodin:
 
-![image](https://github.com/user-attachments/assets/784fd3ca-2c94-406d-9271-952923308ab6)
+![image](https://github.com/user-attachments/assets/34f32b3b-4f88-4d76-a457-89cbeb891d7a)
 
+Najetím myší na buňku se zobrazí detailní informace o překročení času na dodání:
+
+![image](https://github.com/user-attachments/assets/4ebae8c1-7fff-430b-a69f-43f3912e84fc)
 
 
