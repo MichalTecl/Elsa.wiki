@@ -13,7 +13,6 @@ V tabulce materiálů je možné kliknutím na název materiálu nebo číslo š
 
 ![image](https://github.com/user-attachments/assets/4506f7ab-e140-45fb-bc94-00ac732bd7a7)
 
-
 V záložce "Suroviny" jsou navíc sloupce "Dodavatel" a "Objednáno". Na název dodavatele je možné kliknout, čímž se zobrazí kontaktní údaje daného dodavatele a vyfiltrují se zobrazené materiály na ty, které se odebírají od tohoto dodavatele. (Dodavatel se určuje podle dodavatele na poslední faktuře za každý materiál)
 
 ![image](https://github.com/user-attachments/assets/81dcf200-baf9-4b12-a99a-16a43356d5f7)
@@ -32,3 +31,8 @@ Najetím myší na buňku se zobrazí detailní informace o překročení času 
 ![image](https://github.com/user-attachments/assets/4ebae8c1-7fff-430b-a69f-43f3912e84fc)
 
 
+K materiálům je možno připínat krátké poznámky:
+
+![image](https://github.com/user-attachments/assets/4fcb697e-ca5d-4437-ab09-169cac3fc267)
+
+Ikona bločku pro vložení/editaci poznámky se objeví po najetí myší na buňku s názvem materiálu.
