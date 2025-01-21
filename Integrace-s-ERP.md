@@ -1,0 +1,1 @@
+# Mapování produktů E-shopů na materiály v Else
