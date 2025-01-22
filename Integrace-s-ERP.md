@@ -12,6 +12,10 @@ V detainím zobrazení lze připojovat a odpojovat produkty a vidět základní 
 
 Pokud nemá materiál žádný připojený produkt, může být kliknutím na ikonu přeškrtnutého oka zneviditelněn. **Zneviditelnění materiálu je platné napříč systémem!** Znovu zviditelnit materiál lze v [editoru materiálů](https://github.com/MichalTecl/Elsa/wiki/Materi%C3%A1l#nastaven%C3%AD-materi%C3%A1l%C5%AF-editor) 
 
+
+***
+
+
 Kromě propojení materiálu s produkty v detailním zobrazení (ikona plus, objeví se textové pole s našeptávačem, po výběru produktu tlačítko pro uložení) lze také využít režim "puzzle":
 
 1. Při najetí myší na položku, která není kompletní ( = chybí materiál nebo produkt), se objeví ikonka dílku puzzle:
@@ -23,5 +27,8 @@ Kromě propojení materiálu s produkty v detailním zobrazení (ikona plus, obj
 
 3. Kliknutím na některý zelený dílek se položky propojí.
 
- 
+
+***
+
+
 
