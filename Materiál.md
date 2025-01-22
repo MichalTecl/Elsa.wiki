@@ -8,7 +8,7 @@ Materiál je typ čehokoliv, co lze mít fyzicky ve skladu. Může to být surov
 
 ## Nastavení materiálů, editor
 Vytváření a úpravy materiálů se provádí pomocí UI Sklady - Konfigurace - záložka dle typu skladu:
-![image](https://github.com/MichalTecl/Elsa/assets/10805704/63134a70-eaee-447d-b09d-10c5682fb22d)
+![image](https://github.com/user-attachments/assets/188886b6-1e8c-4f92-a0e0-9841e8fc460b)
 
 Každému materiálu lze nastavovat vlastnosti:
 
@@ -21,6 +21,7 @@ Každému materiálu lze nastavovat vlastnosti:
 * **Sledovat dodavatele** - při zakládání šarže je povinné vyplnění dodavatele, od kterého byl materiál nakoupen
 * **Může být vyřízen v digitální podobě** - pro dárkové poukazy a pod., které fyzicky nemusí existovat
 * **Unikátní čísla šarží** - aktuálně se nepoužívá
-* **Varovat při minimálním množství** - systém varuje, pokud zásoba materiálu na skladě podkročí zadané množství (funkce Stav skladu TODO link)
+* **Varovat při minimálním množství** - systém varuje, pokud zásoba materiálu na skladě podkročí zadané množství (funkce [Přehled zásob](https://github.com/MichalTecl/Elsa/wiki/Sklady#p%C5%99ehled-z%C3%A1sob))
+* **Limit - max. počet dnů od objednání do naskladnění** - materiálům, které nejsou vyráběné, lze nastavit limit počtu dnů, po jejichž uplynutí systém upozorňuje na nedodanou objednávku suroviny ([viz Přehled zásob](https://github.com/MichalTecl/Elsa/wiki/Sklady#p%C5%99ehled-z%C3%A1sob))
 * **Detekovat opuštěné šarže** - pokud je vyžadováno hlídání "opuštěných" šarží, lze nastavit každému materiálu podmínky této kontroly. Nastaví se počet dnů, po kterých je šarže považována za opuštěnou. Tento počet dnů může být od vytvoření šarže, nebo od posledního použití (použitím se myslí spotřeba při výrobě, prodej v e-shopu, alokace nebo navrácení do/z prodejní akce). Lze také přidat podmínku "Jen pokud byla použita novější šarže". V takovém případě se šarže nepovažuje za opuštěnou, pokud nebyly splněny všechny předchozí podmínky **a také** nebyla již použita novější šarže téhož materiálu.
  Po uplynutí nastaveného počtu dnů od požadované události může být zbývající množství šarže automaticky přesunuto do odpadu, nebo může být přidáno varování do [Inspektora](https://github.com/MichalTecl/Elsa/wiki/Inspektor) V takovém případě je třeba ještě vyplnit pole "Skupina upozornění". Pokud bude skupina upozornění např. "Opuštěné hmoty", vznikne v Inspektoru typ kontroly "Opuštěné hmoty". Tyty typy kontroly lze přiřadit různým uživatelům. Tato pravidla lze také spravovat hromadně pomocí [importu a exportu](https://github.com/MichalTecl/Elsa/wiki/Xls-Import-Export#pravidla-pro-opu%C5%A1t%C4%9Bn%C3%A9-%C5%A1ar%C5%BEe)
