@@ -30,5 +30,5 @@ Kromě propojení materiálu s produkty v detailním zobrazení (ikona plus, obj
 
 ***
 
-
+Pro rychlejší odezvu se seznam produktů z e-shopu stahuje pouze jednou za několik hodin. Pokud je třeba do Elsy dostat změny provedené v ERP, lze vynutit stažení aktuálního seznamu produktů tlačítkem "Načíst produkty z Floxu"
 
