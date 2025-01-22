@@ -10,3 +10,4 @@ Položku, která má materiál, lze rozkliknout pro detailní zobrazení:
 
 V detainím zobrazení lze připojovat a odpojovat produkty a vidět základní statistiky vztažené k produktu - celkový počet objednávek produktu a datum poslední objednávky. **Tyto údaje jsou spočítány pouze za poslední dva roky.**
 
+Pokud nemá materiál žádný připojený produkt, může být kliknutím na ikonu přeškrtnutého oka zneviditelněn. **Zneviditelnění materiálu je platné napříč systémem!** Znovu zviditelnit materiál lze v [editoru materiálů](https://github.com/MichalTecl/Elsa/wiki/Materi%C3%A1l#nastaven%C3%AD-materi%C3%A1l%C5%AF-editor) 
