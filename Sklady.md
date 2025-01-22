@@ -22,7 +22,7 @@ Sloupec "Objednáno" slouží k poznamenání data odeslání objednávky danéh
 
 ![image](https://github.com/user-attachments/assets/44823fbc-20fe-4d00-b136-7b58558f5815)
 
-Pokud má příslušný dodavatel ([Systém -> Data -> Dodavatelé](https://robotelsa.com/UI/Pages/SysData/SysDataPage.html)) nastavenu hodnotu "Počet dnů na doručení objednávky", kontroluje se, zda od data objednání již neuběhla delší než tato nastavená doba. Po jejím uplynutí se záznam suroviny opět přesune do závažného stavu a ukáže se ikonka hodin:
+Doba od objednání do naskladnění však může být limitována. Limit lze nastavit jako "Limit - max. počet dnů od objednání do naskladnění" v [editoru materiálu](https://github.com/MichalTecl/Elsa/wiki/Materi%C3%A1l#nastaven%C3%AD-materi%C3%A1l%C5%AF-editor) nebo na úrovni dodavatele ([Systém -> Data -> Dodavatelé](https://robotelsa.com/UI/Pages/SysData/SysDataPage.html)) nastavenu hodnotu "Počet dnů na doručení objednávky". Přednost má hodnota na úrovni materiálu, není-li nastavena, kontroluje se hodnota na úrovni dodavatele. Po uplynutí nastaveného limitu se záznam suroviny opět přesune do závažného stavu a ukáže se ikonka hodin:
 
 ![image](https://github.com/user-attachments/assets/34f32b3b-4f88-4d76-a457-89cbeb891d7a)
 
