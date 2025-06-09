@@ -102,5 +102,14 @@ Administrace -> Produkty -> Otevřít požadovanou sadu, na konec HTML popisku v
 	}
 </p>
 ```
-
+```SQL
+INSERT INTO KitSelectionGroupItem (ItemName, KitSelectionGroupId, Shortcut, InTextMarker)
+SELECT TOP 1 N'Výhodné MEGA balení: bezsodá Citronová meduňka', ksg.Id, N'bezsodý Citronová meduňka', N'Citronová meduňka (bez sody)' 
+  FROM KitDefinition kdef 
+  JOIN KitSelectionGroup ksg ON (kdef.Id = ksg.KitDefinitionId)
+  JOIN KitSelectionGroupItem ksgi ON (ksgi.KitSelectionGroupId = ksg.Id)
+  WHERE kdef.ItemName = N'3 velké výrobky podle vlastního výběru s velkou slevou 20 %'
+    AND ksg.Name = N'Mega Deo'
+    AND NOT EXISTS(SELECT TOP 1 1 FROM KitSelectionGroupItem exi WHERE exi.InTextMarker = N'Citronová meduňka (bez sody)') 
+```
 
