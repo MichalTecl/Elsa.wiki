@@ -94,12 +94,13 @@ Administrace -> Stránky -> Rozkliknout stránku s produkty -> Kliknutím a náz
 Administrace -> Produkty -> Otevřít požadovanou sadu, na konec HTML popisku vložit tag s definicí sady:
 ![image](https://github.com/user-attachments/assets/469ca8fd-e631-4b6c-b9b8-ff34e3e11271)
 
-`<p style="display: none;">`
-`##SADA{ `
-    `"Mega deodorant (80 g v plastu)": [ "Citronová meduňka (bez sody)", "V cukrárně (bez sody)", "V lese najdeš se (bez sody)", "Citronová meduňka (se sodou)", "Růžová zahrada (se sodou)", "Levandulové pole (se sodou)", "Pačuli, máta, rozmarýn (se sodou)"], `
-    `"Mega pleťový krém (60 ml)": ["Citronová meduňka (mastná pleť)", "Arganový olej, levandule (smíšená, normální pleť)", "Anti-pupínek (akné, problematická pleť)", "Smyslná a věrná sama sobě (suchá, zralá pleť)", "Kakaové máslo, vanilka (suchá, citlivá pleť)", "Olej z granátového jablka (citlivá pleť)"] `
-	`}`
-`</p>`
-
+```html
+<p style="display: none;">
+##SADA{ 
+    "Mega deodorant (80 g v plastu)": [ "Citronová meduňka (bez sody)", "V cukrárně (bez sody)", "V lese najdeš se (bez sody)", "Citronová meduňka (se sodou)", "Růžová zahrada (se sodou)", "Levandulové pole (se sodou)", "Pačuli, máta, rozmarýn (se sodou)"], 
+    "Mega pleťový krém (60 ml)": ["Citronová meduňka (mastná pleť)", "Arganový olej, levandule (smíšená, normální pleť)", "Anti-pupínek (akné, problematická pleť)", "Smyslná a věrná sama sobě (suchá, zralá pleť)", "Kakaové máslo, vanilka (suchá, citlivá pleť)", "Olej z granátového jablka (citlivá pleť)"] 
+	}
+</p>
+```
 
 
