@@ -113,3 +113,16 @@ SELECT TOP 1 N'Výhodné MEGA balení: bezsodá Citronová meduňka', ksg.Id, N'
     AND NOT EXISTS(SELECT TOP 1 1 FROM KitSelectionGroupItem exi WHERE exi.InTextMarker = N'Citronová meduňka (bez sody)') 
 ```
 
+# Ribbon
+
+V administraci je trvale tento blok:
+
+![image](https://github.com/user-attachments/assets/5af2bdf2-860e-401b-9ea6-032e4f911b18)
+
+Aktivace a deaktivace ribbonu na stránkách se dělá očičkem v pravém rohu bloku. 
+
+Změny obsahu možno provádět normálně v textovém editoru, v HTML režimu potom:
+
+![image](https://github.com/user-attachments/assets/e7f36d2f-33c8-4a42-9853-3e1c2a1faab1)
+
+Kliknutím na křížek návštěvník schová ribbon. Tento stav platí v konkrétním prohlížeči (tj. na mobilu nebo na počítači v práci uvidí ribbon znova) a pro konkrétní text ribbonu (tj. při příští akci s jiným textem bude zase ribbon viditelný pro všechny)
