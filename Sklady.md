@@ -35,11 +35,10 @@ Pokud je pro konkrétní objednávku třeba nastavit delší čekání na doruč
 ![image](https://github.com/user-attachments/assets/2e765bf2-4a9e-400f-bd8e-824920d5817c)
 
 Nebo přímo v přehledu zásob ikonou kalendáře, která se objeví po najetí na řádek se surovinou po limitu:
-![image](https://github.com/user-attachments/assets/fbe5263e-dd46-4352-8f18-38bb3e5e19d9")
+![image](https://github.com/user-attachments/assets/fbe5263e-dd46-4352-8f18-38bb3e5e19d9)
 
 Ručně nastyavený limit je potom možné smazat (i pro nastavení jiného) ikonou kalendáře s mínusem v přehledu zásob:
 ![image](https://github.com/user-attachments/assets/c2f2536f-6380-4d15-bc07-c54e3fc3285e)
-
 
 
 K materiálům je možno připínat krátké poznámky:
